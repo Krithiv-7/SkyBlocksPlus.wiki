@@ -18,15 +18,15 @@ SkyBlocks+ is a carefully curated modpack designed specifically for Hypixel SkyB
 ## Table of Contents
 
 ### Getting Started
-- [Installation Guide](./installation.md)
-- [First Launch Setup](./first-launch.md)
-- [Recommended Settings](./recommended-settings.md)
-- [Keybinding Reference](./keybindings.md)
+- [Installation Guide](./installation)
+- [First Launch Setup](./first-launch)
+- [Recommended Settings](./recommended-settings)
+- [Keybinding Reference](./keybindings)
 
 ### Features & Modules
-- [Inventory Management](./features/inventory-management.md)
-- [Dungeon Features](./features/dungeon-features.md)
-- [Auction House Tools](./features/auction-house.md)
+- [Inventory Management](./features/inventory-management)
+- [Dungeon Features](./features/dungeon-features)
+- [Auction House Tools](./features/auction-house)
 - [Farming Tools](./features/farming-tools.md)
 - [Mining Tools](./features/mining-tools.md)
 - [Combat Assistance](./features/combat.md)

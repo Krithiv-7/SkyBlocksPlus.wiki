@@ -1,5 +1,7 @@
 # First Launch Setup
 
+
+
 This guide will walk you through the initial setup and configuration of SkyBlocks+ to ensure the best possible experience. Follow these steps after completing the [installation process](./installation).
 
 ## First Time Launch
@@ -11,13 +13,17 @@ This guide will walk you through the initial setup and configuration of SkyBlock
    - This wizard will automatically optimize Minecraft settings according to your PC specifications
    - We recommend enabling **HUD Caching** when prompted, as it significantly improves Minecraft graphics performance
 5. Once the setup is complete, you'll be taken to the main menu
+6. **Note:** After SkyClient-Cosmetic is installed, you'll see a custom **Play Hypixel** button directly on the home screen for easy access
 
 ## Essential Settings
 
 ### Video Settings
 
 1. From the main menu, click **Options** → **Video Settings**
-2. Adjust your settings based on your computer's capabilities:
+2. **Important:** Set GUI Scale to Normal (or 2)
+   - Higher values can make the interface choppy and excessively large
+   - This is especially important for SkyBlocks+ interface elements
+3. Adjust your settings based on your computer's capabilities:
 
 #### Recommended Settings for Lower-End PCs:
 - Graphics: Fast
@@ -149,11 +155,8 @@ If you experience performance issues after launching:
 
 To connect to Hypixel (the primary server for SkyBlock):
 
-1. Click "Multiplayer" from main menu
-2. Click "Add Server"
-3. Server Name: Hypixel
-4. Server Address: mc.hypixel.net
-5. Click "Done" and then connect
+1. From the main menu, click the **Play Hypixel** button that SkyClient-Cosmetic has added
+   - Alternatively: Click "Multiplayer" → "Add Server" → Enter "mc.hypixel.net" → "Done" → Connect
 
 ## Getting Help
 

@@ -15,6 +15,10 @@ New to SkyBlocks+? Start with these guides:
 - [Installation Guide](./installation) - Step-by-step instructions for installing SkyBlocks+
 - [First Launch Setup](./first-launch) - Configure your modpack after installation
 - [Features Overview](./features) - Explore the capabilities of SkyBlocks+
+- [Mods Guide](./mods-guide) - Comprehensive Guide for Mods
+- [Resources Pack Guide](./Resource-Pack-Guide) - Comprehensive Guide for Resource Packs
+
+
 
 ## Support
 

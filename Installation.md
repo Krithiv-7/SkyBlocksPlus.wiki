@@ -154,8 +154,8 @@ If you encounter issues during installation:
 - **Missing mods**: Verify that all files were extracted correctly
 - **Compatibility issues**: Check if you have other mods that might conflict with SkyBlocks+
 
-For more specific troubleshooting, see our [Common Issues](./troubleshooting/common-issues.md) page or join our [Discord](https://discord.gg/uuSYkzahBj) for assistance.
+For more specific troubleshooting, see our [Common Issues](./troubleshooting/common-issues) page or join our [Discord](https://discord.gg/uuSYkzahBj) for assistance.
 
 ## Next Steps
 
-After installation, check out the [First Launch Setup](./first-launch.md) guide to configure your SkyBlocks+ experience!
+After installation, check out the [First Launch Setup](./first-launch) guide to configure your SkyBlocks+ experience!

@@ -1,77 +1,32 @@
 # SkyBlocks+ Wiki
 
-<div align="center">
+*Last updated: 2025-03-09 14:23:27 by Krithiv-7*
 
-![SkyBlocks+ Logo](https://cdn.modrinth.com/data/cached_images/68bcf014f06748a40625d3aa2286736f20ca69b1_0.webp)
+Welcome to the official SkyBlocks+ Wiki! This resource is designed to help you get the most out of your SkyBlocks+ experience on Hypixel SkyBlock.
 
-[![Discord](https://img.shields.io/badge/Join%20our-Discord-7289DA?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/uuSYkzahBj)
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Krithiv-7/SkyBlocksPlus)
-[![Modrinth](https://img.shields.io/badge/Modrinth-Page-1bd96a?style=flat-square&logo=modrinth&logoColor=white)](https://modrinth.com/user/krithiv_7)
+## What is SkyBlocks+?
 
-*Last updated: 2025-03-09 11:37:04 by Krithiv-7*
-</div>
+SkyBlocks+ is a carefully curated modpack designed specifically for Hypixel SkyBlock players. It combines performance optimization, quality-of-life features, and specialized tools to enhance your gameplay while maintaining full compatibility with Hypixel server rules.
 
-## Welcome to SkyBlocks+
+## Getting Started
 
-SkyBlocks+ is a carefully curated modpack designed specifically for Hypixel SkyBlock players. This wiki serves as your guide to getting started, configuring, and making the most of all the features included in the modpack.
+New to SkyBlocks+? Start with these guides:
 
-## Table of Contents
+- [Installation Guide](./installation) - Step-by-step instructions for installing SkyBlocks+
+- [First Launch Setup](./first-launch) - Configure your modpack after installation
+- [Features Overview](./features) - Explore the capabilities of SkyBlocks+
 
-### Getting Started
-- [Installation Guide](./installation)
-- [First Launch Setup](./first-launch)
-- [Recommended Settings](./recommended-settings)
-- [Keybinding Reference](./keybindings)
+## Support
 
-### Features & Modules
-- [Inventory Management](./features/inventory-management)
-- [Dungeon Features](./features/dungeon-features)
-- [Auction House Tools](./features/auction-house)
-- [Farming Tools](./features/farming-tools.md)
-- [Mining Tools](./features/mining-tools.md)
-- [Combat Assistance](./features/combat.md)
-- [Visual Enhancements](./features/visual.md)
+Having issues with SkyBlocks+? Join our community for help:
 
-### Individual Mods
-- [NotEnoughUpdates Guide](./mods/neu.md)
-- [Skytils Guide](./mods/skytils.md)
-- [SkyBlock Addons Guide](./mods/sba.md)
-- [SkyHanni Guide](./mods/skyhanni.md)
-- [Dungeon Guide](./mods/dungeon-guide.md)
-- [ChatTrigger Scripts](./mods/chattrigger.md)
+- [Discord Server](https://discord.gg/uuSYkzahBj) - Get real-time support and chat with other users
+- [GitHub Repository](https://github.com/Krithiv-7/SkyBlocksPlus) - Report bugs or contribute to the project
 
-### Troubleshooting
-- [Common Issues](./troubleshooting/common-issues.md)
-- [Crash Fixes](./troubleshooting/crash-fixes.md)
-- [Performance Optimization](./troubleshooting/performance.md)
-- [Mod Conflicts](./troubleshooting/conflicts.md)
+## About This Wiki
 
-### Contributing
-- [Bug Reports](./contributing/bug-reports.md)
-- [Feature Requests](./contributing/feature-requests.md)
-- [Development Guide](./contributing/development.md)
+This wiki is maintained by the SkyBlocks+ development team and community contributors. If you'd like to contribute to the documentation, please see our [GitHub repository](https://github.com/Krithiv-7/SkyBlocksPlus).
 
-### Community
-- [Discord Rules](./community/discord-rules.md)
-- [Frequently Asked Questions](./community/faq.md)
-- [Support](./community/support.md)
+---
 
-## Quick Links
-
-- [Latest Changelog](../CHANGELOG.md)
-- [Download SkyBlocks+](https://github.com/Krithiv-7/SkyBlocksPlus/releases)
-- [Report a Bug](https://github.com/Krithiv-7/SkyBlocksPlus/issues)
-- [Personal Links](https://links.krithiv.work)
-
-## Support the Project
-
-If you enjoy SkyBlocks+ and would like to support its continued development:
-
-- Star the repository on GitHub
-- Share with your friends
-- Contribute to the codebase
-- Join our community and provide feedback
-
-## License
-
-SkyBlocks+ is distributed under the GNU General Public License v3.0 (GPL-3.0). Individual mods included in the pack maintain their respective licenses.
+*SkyBlocks+ is not affiliated with Mojang or Hypixel. Minecraft is a registered trademark of Mojang AB.*

@@ -39,14 +39,14 @@ Before installing SkyBlocks+, make sure you have:
    - Run the installer and select "Install client"
    - Launch Minecraft with the Forge profile at least once, then close it
 
-2. Download the SkyBlocks+ zip file from [GitHub Releases](https://github.com/Krithiv-7/SkyBlocksPlus/releases)
+2. Download the SkyBlocks+ zip/7z file from [GitHub Releases](https://github.com/Krithiv-7/SkyBlocksPlus/releases)
 
 3. Locate your Minecraft installation folder:
    - Windows: `%APPDATA%\.minecraft`
    - macOS: `~/Library/Application Support/minecraft`
    - Linux: `~/.minecraft`
 
-4. Extract the zip file contents into the `.minecraft` folder, allowing it to merge with existing directories
+4. Extract the zip/7z file contents into the `.minecraft` folder, allowing it to merge with existing directories
 
 5. Launch Minecraft with the Forge profile
 
@@ -59,7 +59,7 @@ Before installing SkyBlocks+, make sure you have:
 4. Right-click the instance and select "Edit"
 5. Go to "Version" and click "Install Forge"
 6. Select Forge for 1.8.9
-7. Download the SkyBlocks+ zip file and extract its contents
+7. Download the SkyBlocks+ zip/7z file and extract its contents
 8. In the launcher, right-click the instance, select "Instance Folder"
 9. Copy the mods and config folders from the extracted SkyBlocks+ files to the instance folder
 

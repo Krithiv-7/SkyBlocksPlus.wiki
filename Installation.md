@@ -18,11 +18,8 @@ Before installing SkyBlocks+, make sure you have:
 
 ## Installation Methods
 
-### Method 1: Using Modrinth (Coming Soon)
+### Method 1: Using Modrinth
 
-> **Note:** The Modrinth installation method is currently unavailable as the modpack is still under verification. Please use one of the alternative methods below until the verification process is complete.
-
-Once available:
 1. Visit the SkyBlocks+ Modrinth page at [modrinth.com/modpack/sbp](https://modrinth.com/modpack/sbp)
 2. You can either:
    - Click the "Install" button to open with the Modrinth App automatically

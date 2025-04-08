@@ -1,6 +1,3 @@
-# Installation Guide
-
-
 
 This guide will walk you through the process of installing SkyBlocks+ on your computer.
 
@@ -63,7 +60,7 @@ Before installing SkyBlocks+, make sure you have:
 8. In the launcher, right-click the instance, select "Instance Folder"
 9. Copy the mods and config folders from the extracted SkyBlocks+ files to the instance folder
 
-> **Note:** CurseForge/GDLauncher support is not currently available but will be added soon. In the meantime, you can follow the Third-Party Launcher setup instructions above to install SkyBlocks+ with these launchers manually.
+> **Note:** CurseForge/GDLauncher support is not currently available. In the meantime, you can follow the Third-Party Launcher setup instructions above to install SkyBlocks+ with these launchers manually. (Not coming anytime soon!)
 
 ## Installing OptiFine
 

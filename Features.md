@@ -1,6 +1,5 @@
 # SkyBlocks+ Features Guide
 
-*Last updated: 2025-03-09 14:17:03 by Krithiv-7*
 
 This guide provides an overview of all the major features available in the SkyBlocks+ modpack. After completing the [installation](./installation) and [first launch setup](./first-launch), you'll want to explore these powerful capabilities.
 

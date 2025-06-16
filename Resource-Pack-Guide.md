@@ -1,6 +1,5 @@
 # SkyBlocks+ Resource Packs Guide
 
-*Last updated: 2025-03-09 14:41:19 by Krithiv-7*
 
 This guide helps you enhance your SkyBlocks+ experience with resource packs specifically designed for Hypixel SkyBlock.
 
@@ -127,4 +126,4 @@ Advanced users can create their own textures:
 
 ---
 
-For additional help with resource packs, join our [Discord community](https://discord.gg/uuSYkzahBj).
+For additional help with resource packs, join our [Discord community](https://discord.krithiv.dev).

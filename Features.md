@@ -184,7 +184,7 @@ To maximize your experience with SkyBlocks+:
 1. Take time to configure each major mod (NEU, SBA, Patcher)
 2. Customize your HUD layout through OneConfig
 3. Set up keybinds that feel comfortable for you
-4. Join our [Discord community](https://discord.gg/uuSYkzahBj) to share tips and configurations
+4. Join our [Discord community](https://discord.krithiv.dev) to share tips and configurations
 
 ## Future Updates
 

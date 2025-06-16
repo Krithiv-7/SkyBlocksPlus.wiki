@@ -1,6 +1,5 @@
 # SkyBlocks+ Wiki
 
-*Last updated: 2025-03-09 14:23:27 by Krithiv-7*
 
 Welcome to the official SkyBlocks+ Wiki! This resource is designed to help you get the most out of your SkyBlocks+ experience on Hypixel SkyBlock.
 
@@ -24,7 +23,7 @@ New to SkyBlocks+? Start with these guides:
 
 Having issues with SkyBlocks+? Join our community for help:
 
-- [Discord Server](https://discord.gg/uuSYkzahBj) - Get real-time support and chat with other users
+- [Discord Server](https://discord.krithiv.dev) - Get real-time support and chat with other users
 - [GitHub Repository](https://github.com/Krithiv-7/SkyBlocksPlus) - Report bugs or contribute to the project
 
 ## About This Wiki

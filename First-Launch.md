@@ -163,7 +163,7 @@ To connect to Hypixel (the primary server for SkyBlock):
 If you encounter issues not covered in this guide:
 
 - Check the [Common Issues](./troubleshooting/common-issues) page
-- Join our [Discord](https://discord.gg/uuSYkzahBj) for community support
+- Join our [Discord](https://discord.krithiv.dev) for community support
 - Report bugs on our [GitHub Issues](https://github.com/Krithiv-7/SkyBlocksPlus/issues) page
 
 ## Next Steps
